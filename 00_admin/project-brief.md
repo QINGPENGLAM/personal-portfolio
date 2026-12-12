@@ -1,5 +1,9 @@
 # Project brief
 
+## 2026-12-11 · Dreamweaver P3 Gold
+
+The Projects page includes Dreamweaver, the EECS 494 P3 Gold team game, with a dedicated case study and desktop downloads.
+
 Build QingPeng Lam's recruiter-friendly engineering portfolio with an optional explorable 3D world. The direct HTML portfolio must remain complete, accessible, evidence-backed, and usable without WebGL.
 
 ## Current status

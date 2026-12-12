@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-11 · Dreamweaver P3 Gold
+
+Link to a single Gold release so players can choose a platform from the same Download Game button used by Zelda. Keep the Unity source in the team repository.
+
 ## 2026-08-16 Experience and Skills repository evidence
 
 - Reuse one static Server Component on both routes so repository counts, live-page totals, snapshot date, and all 39 code links continue to derive from the validated archive data instead of duplicated page copy.

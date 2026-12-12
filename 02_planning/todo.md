@@ -1,5 +1,9 @@
 # TODO
 
+## 2026-12-11 · Dreamweaver P3 Gold
+
+- [x] Add a Dreamweaver case study with gameplay screenshots and a platform selection link for P3 Gold.
+
 ## Release review
 
 - Review and action the ordered findings in `docs/PUBLIC_PROJECT_CODEBASE_AUDIT_2026-08-11.md`

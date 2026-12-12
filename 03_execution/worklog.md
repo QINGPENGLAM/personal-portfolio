@@ -1,5 +1,9 @@
 # Worklog
 
+## 2026-12-11 · Dreamweaver P3 Gold
+
+Added the Dreamweaver card and case study using two gameplay captures from the team checkout. Checked contribution wording against QingPeng’s commits. Both supplied ZIP archives passed integrity checks. The larger static export exceeded its size budget on the first build. Lossless PNG recompression preserved the existing screenshots’ decoded pixels and URLs.
+
 ## 2026-08-16 · Experience and Skills repository evidence
 
 - Added a reusable published-evidence panel to `/experience` and `/skills` with the 39 public-repository total, 18 verified live pages, 2026-08-16 snapshot date, archive and insight links, and an expandable index of all 39 repository names
