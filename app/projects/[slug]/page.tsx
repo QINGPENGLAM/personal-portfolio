@@ -54,7 +54,7 @@ export default async function ProjectCaseStudyPage({ params }: { params: Promise
 
   return (
     <main className="case-study-page">
-      <div className="case-study-page-nav"><Link href="/projects">← All projects</Link><Link href="/world">View project landmarks in the world <span aria-hidden="true">◇</span></Link></div>
+      <div className="case-study-page-nav"><Link href="/projects">← All projects</Link></div>
       <CaseStudyContent project={project} />
       <script dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }} type="application/ld+json" />
     </main>

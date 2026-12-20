@@ -30,7 +30,7 @@ export function SiteHeader() {
 
       <div className="header-actions">
         {pathname === '/' ? (
-          <Link className="quick-view-link world-entry-link" href="/world"><span aria-hidden="true">◇</span> <span className="world-entry-full">Explore My 3D World</span><span className="world-entry-short">3D World ↗</span></Link>
+          <Link className="quick-view-link" href="/#quick-view">Portfolio Overview</Link>
         ) : <Link className="quick-view-link" data-analytics-event="recruiter_view_opened" href="/#quick-view">Recruiter View</Link>}
         <AudioToggle />
         <ThemeToggle />
@@ -42,7 +42,6 @@ export function SiteHeader() {
           {navigation.map((item) => (
             <Link href={item.href} key={item.href} onClick={(event) => event.currentTarget.closest('details')?.removeAttribute('open')}>{item.label}</Link>
           ))}
-          <Link href="/world" onClick={(event) => event.currentTarget.closest('details')?.removeAttribute('open')}>Enter world</Link>
         </nav>
       </details>
     </header>

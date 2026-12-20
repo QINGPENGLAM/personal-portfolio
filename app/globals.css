@@ -941,12 +941,12 @@ html.lenis, html.lenis body { height: auto; }
 .selene-layer { position: absolute; inset: 0; will-change: transform; pointer-events: none; }
 .selene-layer-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .selene-ground-apron { position: absolute; top: 100%; right: 0; left: 0; height: 110vh; background: #05070c; }
-.selene-title { position: absolute; top: 26%; right: 0; left: 0; text-align: center; padding: 0 4vw; }
-.selene-name { margin: 0; color: #fff; font-family: var(--font-selene-display), sans-serif; font-size: clamp(1.65rem, 5.8vw, 7rem); font-weight: 400; line-height: 1.12; letter-spacing: inherit; text-shadow: 0 4px 40px rgba(0,0,0,.7); }
-.selene-kicker { margin: 18px 0 0; color: #c9ccd3; font-family: var(--font-selene-mono), monospace; font-size: 10px; line-height: 1.8; letter-spacing: .16em; text-transform: uppercase; }
-.selene-description { max-width: 480px; margin: 18px auto 0; padding: 0 12px; color: #d8dce5; font-size: 14px; line-height: 1.65; letter-spacing: 0; text-shadow: 0 2px 14px #05070c; }
-.selene-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; letter-spacing: .1em; }
-.selene-button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 13px 18px; border: 1px solid #fff; border-radius: 4px; background: #fff; color: #05070c; font-family: var(--font-selene-mono), monospace; font-size: 10px; text-transform: uppercase; }
+.selene-title { position: absolute; top: 24%; right: 0; left: 0; text-align: center; padding: 0 24px; }
+.selene-name { max-width: 980px; margin: 0 auto; color: #fff; font-family: var(--font-selene-text), sans-serif; font-size: clamp(3rem, 7vw, 5.5rem); font-weight: 620; line-height: .98; letter-spacing: -.055em; text-wrap: balance; text-shadow: 0 4px 40px rgba(0,0,0,.7); }
+.selene-kicker { margin: 20px 0 0; color: #c9ccd3; font-family: var(--font-selene-text), sans-serif; font-size: 12px; line-height: 1.5; letter-spacing: .08em; text-transform: uppercase; }
+.selene-description { max-width: 560px; margin: 16px auto 0; padding: 0 12px; color: #d8dce5; font-size: 17px; line-height: 1.55; letter-spacing: -.01em; text-shadow: 0 2px 14px #05070c; }
+.selene-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; letter-spacing: 0; }
+.selene-button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 44px; padding: 11px 18px; border: 1px solid #fff; border-radius: 980px; background: #fff; color: #05070c; font-family: var(--font-selene-text), sans-serif; font-size: 14px; font-weight: 650; text-transform: none; }
 .selene-button:hover { border-color: #6fb6ff; background: #6fb6ff; }
 .selene-button-outline { border-color: rgba(255,255,255,.4); background: rgba(5,7,12,.55); color: #fff; }
 .selene-button-outline:hover { color: #05070c; }
@@ -1050,9 +1050,6 @@ html.lenis, html.lenis body { height: auto; }
 .reel-controls button { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid #6fb6ff80; border-radius: 50%; background: #0b1423; color: #e5f2ff; font-size: 20px; cursor: pointer; }
 .reel-controls button:hover:not(:disabled) { border-color: #6fb6ff; background: #18314b; }
 .reel-controls button:disabled { opacity: .3; cursor: default; }
-.world-entry-short { display: none; }
-.selene-header .world-entry-link { display: inline-flex; align-items: center; gap: 9px; border: 1px solid #b6d9ff; background: #e5f2ff; box-shadow: 0 0 24px #6fb6ff2b; }
-.selene-header .world-entry-link:hover { background: #6fb6ff; }
 .selene-dust-actions { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-top: 28px; }
 .selene-dust-actions .selene-skip-intro { margin-top: 0; }
 @media (max-width: 767px) {
@@ -1065,9 +1062,6 @@ html.lenis, html.lenis body { height: auto; }
   .reel-card-caption { padding: 16px; }
   .reel-card-caption h3 { font-size: 13px; }
   .reel-card-description { font-size: 12px; }
-  .selene-header .world-entry-link { position: absolute; top: 76px; right: 16px; display: inline-flex; padding: 9px 12px; }
-  .world-entry-full { display: none; }
-  .world-entry-short { display: inline; }
   .selene-elevation { top: 126px; }
 }
 
@@ -1092,15 +1086,11 @@ h3, .project-reel h3 { font-family: var(--font-sans); font-weight: 650; letter-s
 .selene-button { min-height: 44px; padding: 10px 16px; border-color: #f2e6c9; background: #f2e6c9; font-family: var(--font-sans); font-size: 13px; font-weight: 650; letter-spacing: 0; text-transform: none; }
 .selene-button-outline { border-color: #c9d2df80; background: #080d16cc; color: #eef1f5; }
 .selene-dust-copy { top: 51%; }
-.selene-dust-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 420px; margin: 20px auto 0; text-align: left; }
+.selene-dust-actions { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; max-width: 280px; margin: 20px auto 0; text-align: left; }
 .selene-path { position: relative; display: flex; flex-direction: column; justify-content: center; min-height: 44px; padding: 10px 12px; border: 1px solid #c6d5e34d; border-radius: 6px; background: #080d16e6; color: #eef1f5; }
 .selene-path-label, .selene-path-detail { display: none; }
 .selene-path strong { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-family: var(--font-sans); font-size: 13px; line-height: 1.4; font-weight: 650; }
-.selene-path-world { border-color: #f2e6c9; background: #f2e6c9; color: #10141c; box-shadow: 0 0 45px #f2e6c91a; }
-.selene-path-world:hover { background: #fff2d7; }
 .selene-path-quick:hover { border-color: #a2c8ed; background: #122030; }
-.selene-header .world-entry-link { min-height: 44px; padding: 10px 18px; border-color: #f2e6c9; background: #f2e6c9; color: #10141c; box-shadow: 0 0 30px #f2e6c915; font-family: var(--font-sans); font-size: 12px; font-weight: 700; letter-spacing: 0; text-transform: none; }
-.selene-header .world-entry-link:hover { background: #fff2d7; }
 .reel-all-projects { display: inline-flex; align-items: center; justify-content: space-between; gap: 28px; min-height: 50px; margin-top: 14px; padding: 13px 20px; border: 1px solid #f2e6c9; border-radius: 4px; background: #f2e6c9; color: #10141c; font-family: var(--font-sans); font-size: 14px; font-weight: 700; letter-spacing: 0; text-transform: none; }
 .reel-all-projects:hover { background: #fff2d7; text-decoration: none; }
 .reel-all-projects > span:last-child { font-size: 20px; }
@@ -1108,7 +1098,6 @@ h3, .project-reel h3 { font-family: var(--font-sans); font-weight: 650; letter-s
   .selene-dust-actions { grid-template-columns: 1fr; gap: 8px; max-width: 240px; margin-top: 20px; }
   .selene-scroll-prompt { margin-top: 18px; font-size: 9px; letter-spacing: .2em; }
   .selene-dust-name { margin-top: 16px; }
-  .selene-header .world-entry-link { min-height: 40px; padding: 8px 12px; font-size: 12px; }
   .selene-elevation { top: 132px; }
   .reel-all-projects { margin-top: 10px; }
   .recruiter-summary { padding: 24px; }

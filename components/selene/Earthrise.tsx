@@ -1,7 +1,6 @@
 'use client';
 
 import {useEffect, useRef} from 'react';
-import Link from 'next/link';
 import {QuickViewLink} from './QuickViewLink';
 import {profile} from '@/data/profile';
 import {withBasePath} from '@/lib/site';
@@ -179,7 +178,6 @@ export function Earthrise() {
           <p className="selene-kicker">{hero.kicker}</p>
           <p className="selene-description">{profile.headline}</p>
           <div className="selene-actions">
-            <Link href="/world" className="selene-button">Explore My 3D World <span aria-hidden="true">↗</span></Link>
             <QuickViewLink className="selene-button selene-button-outline">Quick Portfolio View <span aria-hidden="true">↓</span></QuickViewLink>
           </div>
           <a className="selene-resume" download data-analytics-event="resume_downloaded" href={withBasePath(profile.resumePath)}>Download résumé ↓</a>
@@ -203,7 +201,6 @@ export function Earthrise() {
               Scroll to clear the dust
             </p>
             <div className="selene-dust-actions">
-              <Link className="selene-path selene-path-world" href="/world"><span className="selene-path-label">Interactive experience</span><strong>Explore my 3D world <span aria-hidden="true">↗</span></strong><span className="selene-path-detail">Walk through my work. Discover what I build.</span></Link>
               <QuickViewLink className="selene-path selene-path-quick"><span className="selene-path-label">Straight to the essentials</span><strong>Quick Portfolio View <span aria-hidden="true">↓</span></strong><span className="selene-path-detail">Experience, skills and résumé. No intro.</span></QuickViewLink>
             </div>
             <span aria-hidden="true" className="selene-scroll-arrow">
