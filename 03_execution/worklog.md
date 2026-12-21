@@ -1249,3 +1249,5 @@ Validation for grouped stories: 140 unit tests, lint, TypeScript, local/configur
 
 ## Story chatbot release verified — 2026-11-17
 Feature commit e9ec715bfcd0b652c5115ee6c9a94483e5cab079 was pushed to origin/master. Actions run 44105142116 completed quality and deploy successfully. Fresh public desktop and mobile browser checks verified five topic controls (All plus four groups), a fixed Gmail story reply with no AI requests, its visible About source anchor, default-off music, no horizontal overflow and no page errors. The first live check briefly saw the earlier page during deployment propagation; new Last-Modified 2026-11-17 14:50:01 GMT and a fresh browser retry confirmed the released content. Raw dossier remains outside the repository. Verification used no live inference.
+
+2026-12-20. Pages run 50689312224 stopped at the homepage unit test. Reproduced the failure, inverted the obsolete World link assertion and reran all 140 unit tests successfully. Future navigation edits should update the matching rendered-link expectations in the same commit.

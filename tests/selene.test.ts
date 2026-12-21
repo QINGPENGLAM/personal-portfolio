@@ -23,7 +23,7 @@ describe('portfolio Earthrise choreography', () => {
  it('server-renders personal destinations and local responsive layers without a JS gate', () => {
   const html = renderToStaticMarkup(createElement(Earthrise))
   expect(html).toContain('QINGPENG LAM')
-  expect(html).toContain('href="/world"')
+  expect(html).not.toContain('href="/world"')
   expect(html).toContain('href="/#quick-view"')
   expect(html).toContain(withBasePath('/resume/QingPengLam_Resume.pdf'))
   for (const layer of ['sky', 'earth', 'moonscape', 'frame', 'astronaut', 'ground']) {

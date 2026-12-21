@@ -427,3 +427,5 @@ Removed the exact user-selected required-stage/opt-in/cloud-status passage from 
 - [x] Owner approved story-bank chat design; implemented grouped local choices and six curated public stories.
 
 - [x] Push grouped story feature; run 44105142116 quality/deploy and live desktop/mobile checks passed.
+
+- [x] Fix and reproduce the stale homepage assertion from Pages run 50689312224.

@@ -705,3 +705,5 @@ Run 44098091338 on commit 44ca7be failed only assistant-local.spec.ts in all fou
 
 ## Grouped public story choices — 2026-11-17
 Owner approved four topic groups and six curated English stories from the supplied interview bank. Added About-page story anchors, shared deterministic/retrieval content, topic filtering and local premade replies even with a configured AI endpoint. Free-text AI remains available, and its privacy notice accurately covers recent chat. Raw dossier remains outside the repository; selected summaries preserve stage, contribution and impact boundaries. Independent review found an overbroad preset-isolation phrase; revised to “Preset choices are answered locally” while retaining the recent-chat disclosure. Reflection: one shared source keeps public pages, fixed answers and retrieval consistent; source evidence and coaching instructions must remain distinct. No global-rule change.
+
+2026-12-20. Preserve the intended homepage layout from aff1dd6 and test that the hero omits the World link while still offering Quick Portfolio View.
